@@ -5,7 +5,3 @@
 * [Pages](https://github.com/seeren-training/Wordpress/wiki/05)
 * [Menus](https://github.com/seeren-training/Wordpress/wiki/06)
 * [Médias](https://github.com/seeren-training/Wordpress/wiki/07)
-* [Commentaires](https://github.com/seeren-training/Wordpress/wiki/08)
-* [Utilisateurs](https://github.com/seeren-training/Wordpress/wiki/09)
-* [Extensions et thèmes](https://github.com/seeren-training/Wordpress/wiki/10)
-* [Sauvegarde](https://github.com/seeren-training/Wordpress/wiki/11)
